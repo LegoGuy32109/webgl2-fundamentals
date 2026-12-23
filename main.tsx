@@ -1,16 +1,12 @@
-import { Head } from "fresh/runtime";
-import { define } from "../utils.ts";
-import Counter from "@/islands/Counter.tsx";
 import { useSignal } from "@preact/signals";
-import WebglTextureCanvas from "../islands/WebglTextureCanvas.tsx";
+import { render } from "preact";
+import Counter from "./components/Counter.tsx";
+import WebglTextureCanvas from "./components/WebglTextureCanvas.tsx";
 
-export default define.page(function Home() {
+function Home() {
   const count = useSignal(0);
   return (
     <div class="px-4 py-8 mx-auto fresh-gradient min-h-screen">
-      <Head>
-        <title>Webgl Fundamentals</title>
-      </Head>
       <div class="hidden">
         <Counter count={count} />
       </div>
@@ -20,4 +16,6 @@ export default define.page(function Home() {
       </div>
     </div>
   );
-});
+}
+
+render(<Home />, document.getElementById("app")!);

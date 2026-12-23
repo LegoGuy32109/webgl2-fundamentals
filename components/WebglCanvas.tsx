@@ -1,7 +1,7 @@
-import { getRandomLch, oklchToRgb } from "@/color.ts";
-import basicFrag from "../shaders/basic.frag?raw";
-import basicVert from "../shaders/basic.vert?raw";
-import { m3 } from "@/matrix.ts";
+import { getRandomLch, oklchToRgb } from "../color.ts";
+import basicFrag from "../shaders/basic.frag" with { type: "text" };
+import basicVert from "../shaders/basic.vert" with { type: "text" };
+import { m3 } from "../matrix.ts";
 import { easeInOutElastic } from "../animations.ts";
 
 function drawRectangle(

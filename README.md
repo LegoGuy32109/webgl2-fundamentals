@@ -1,13 +1,13 @@
-# Fresh project
+# WebGL2 fundamentals
 
-## Usage
-
-Make sure to install Deno:
-
-Then start the project in development mode:
+Small WebGL2 experiments. The page runs on [Bun](https://bun.sh) and is hosted
+on Vercel as static files.
 
 ```bash
-deno run dev
+bun install
+bun run dev    # http://localhost:8000
+bun run check  # types
+bun run build  # writes dist/
 ```
 
-This will watch the project directory and restart as necessary.
+`main.tsx` picks the canvas that the page shows.
